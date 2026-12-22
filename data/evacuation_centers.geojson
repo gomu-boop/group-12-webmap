@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.983688,
+     11.234936
+    ]
+   },
+   "properties": {
+    "id": "EVAC-01",
+    "name": "EVAC-01",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.234936",
+    "longitude": "124.983688",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.997611,
+     11.240334
+    ]
+   },
+   "properties": {
+    "id": "EVAC-02",
+    "name": "EVAC-02",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.240334",
+    "longitude": "124.997611",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.999354,
+     11.239116
+    ]
+   },
+   "properties": {
+    "id": "EVAC-03",
+    "name": "EVAC-03",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.239116",
+    "longitude": "124.999354",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.997085,
+     11.230434
+    ]
+   },
+   "properties": {
+    "id": "EVAC-04",
+    "name": "EVAC-04",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.230434",
+    "longitude": "124.997085",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.921583,
+     11.253804
+    ]
+   },
+   "properties": {
+    "id": "EVAC-05",
+    "name": "EVAC-05",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.253804",
+    "longitude": "124.921583",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.936584,
+     11.341145
+    ]
+   },
+   "properties": {
+    "id": "EVAC-06",
+    "name": "EVAC-06",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.341145",
+    "longitude": "124.936584",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.021683,
+     11.21772
+    ]
+   },
+   "properties": {
+    "id": "EVAC-07",
+    "name": "EVAC-07",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.21772",
+    "longitude": "125.021683",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.9994,
+     11.212299
+    ]
+   },
+   "properties": {
+    "id": "EVAC-08",
+    "name": "EVAC-08",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.212299",
+    "longitude": "124.9994",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Moderate",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.004986,
+     11.221708
+    ]
+   },
+   "properties": {
+    "id": "EVAC-09",
+    "name": "EVAC-09",
+    "feature_type": "Evacuation Center",
+    "latitude": "11.221708",
+    "longitude": "125.004986",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  }
+ ]
+}

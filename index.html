@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!--
+  Interactive Hazard & Evacuation WebGIS - Tacloban City
+  MODULE 1: valid HTML5 document, document metadata, semantic elements
+            (header, main, aside, section, footer) and links to Leaflet (CDN)
+            plus the project's own stylesheet and script.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive web map of flood hazard, landslide hazard and evacuation centers in Tacloban City, Leyte, Philippines.">
+  <meta name="author" content="Web Mapping final project">
+  <title>Tacloban Hazard &amp; Evacuation WebGIS</title>
+
+  <!-- Leaflet CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <!-- Project stylesheet (MODULE 2 and 3) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__title">
+      <h1>Tacloban Hazard &amp; Evacuation WebGIS</h1>
+      <p>Flood and landslide exposure of points of interest, and the nearest evacuation center</p>
+    </div>
+    <nav class="site-header__nav" aria-label="Page sections">
+      <a href="#search-heading">Search</a>
+      <a href="#filter-heading">Filter</a>
+      <a href="#dashboard-heading">Summary</a>
+      <a href="#map">Map</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+
+    <!-- Sidebar: search, filter and hazard summary dashboard -->
+    <aside class="sidebar" aria-label="Map tools">
+
+      <section class="panel" aria-labelledby="search-heading">
+        <h2 id="search-heading">Find a location</h2>
+        <form id="search-form" class="search" autocomplete="off">
+          <label for="search-input">Name of a point of interest or evacuation center</label>
+          <div class="search__row">
+            <input id="search-input" type="search" list="search-list" placeholder="e.g. POI-03">
+            <button type="submit">Find</button>
+          </div>
+          <datalist id="search-list"></datalist>
+          <p id="search-message" class="hint" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="filter-heading">
+        <h2 id="filter-heading">Filter points of interest</h2>
+        <label for="hazard-filter">Show only POIs that are</label>
+        <select id="hazard-filter">
+          <option value="all">All points of interest</option>
+          <option value="flood-high">In a High flood hazard area</option>
+          <option value="landslide-high">In a High landslide hazard area</option>
+          <option value="both-high">In both High flood and High landslide areas</option>
+          <option value="any-hazard">In any flood or landslide hazard area</option>
+          <option value="no-hazard">Outside all hazard areas</option>
+        </select>
+        <p id="filter-count" class="hint" role="status"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="dashboard-heading">
+        <h2 id="dashboard-heading">Hazard summary</h2>
+        <div id="dashboard" class="dashboard">
+          <p class="hint">Loading analysis&hellip;</p>
+        </div>
+      </section>
+
+      <section class="panel panel--note" aria-labelledby="method-heading">
+        <h2 id="method-heading">How to read this map</h2>
+        <p>Each point of interest is tested against the flood and landslide polygons in your browser (point-in-polygon). When a point touches more than one class, the highest class is used.</p>
+        <p><strong>Distances are straight-line (geographic) distances, not road or travel distances.</strong></p>
+      </section>
+    </aside>
+
+    <!-- Map (MODULE 3: dedicated #map container with explicit dimensions) -->
+    <section class="map-wrap" aria-label="Hazard and evacuation map">
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Hazard layers and points: project datasets for Tacloban City. Basemaps &copy; OpenStreetMap contributors and Esri.
+       Evacuation distances are straight-line and are for planning reference only.</p>
+  </footer>
+
+  <!-- Libraries: Leaflet and Turf (point-in-polygon) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6.5.0/turf.min.js"></script>
+  <!-- Project script (MODULES 4 to 12) -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.980776,
+     11.248836
+    ]
+   },
+   "properties": {
+    "id": "POI-01",
+    "name": "POI-01",
+    "feature_type": "Point of Interest",
+    "latitude": "11.248836",
+    "longitude": "124.980776",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.974235,
+     11.24889
+    ]
+   },
+   "properties": {
+    "id": "POI-02",
+    "name": "POI-02",
+    "feature_type": "Point of Interest",
+    "latitude": "11.24889",
+    "longitude": "124.974235",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Low",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.913852,
+     11.316901
+    ]
+   },
+   "properties": {
+    "id": "POI-03",
+    "name": "POI-03",
+    "feature_type": "Point of Interest",
+    "latitude": "11.316901",
+    "longitude": "124.913852",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.025687,
+     11.226769
+    ]
+   },
+   "properties": {
+    "id": "POI-04",
+    "name": "POI-04",
+    "feature_type": "Point of Interest",
+    "latitude": "11.226769",
+    "longitude": "125.025687",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.007462,
+     11.21127
+    ]
+   },
+   "properties": {
+    "id": "POI-05",
+    "name": "POI-05",
+    "feature_type": "Point of Interest",
+    "latitude": "11.21127",
+    "longitude": "125.007462",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Low",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.99997,
+     11.212131
+    ]
+   },
+   "properties": {
+    "id": "POI-06",
+    "name": "POI-06",
+    "feature_type": "Point of Interest",
+    "latitude": "11.212131",
+    "longitude": "124.99997",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Low",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.001085,
+     11.2005
+    ]
+   },
+   "properties": {
+    "id": "POI-07",
+    "name": "POI-07",
+    "feature_type": "Point of Interest",
+    "latitude": "11.2005",
+    "longitude": "125.001085",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.019999,
+     11.19492
+    ]
+   },
+   "properties": {
+    "id": "POI-08",
+    "name": "POI-08",
+    "feature_type": "Point of Interest",
+    "latitude": "11.19492",
+    "longitude": "125.019999",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.014708,
+     11.212892
+    ]
+   },
+   "properties": {
+    "id": "POI-09",
+    "name": "POI-09",
+    "feature_type": "Point of Interest",
+    "latitude": "11.212892",
+    "longitude": "125.014708",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.971156,
+     11.225211
+    ]
+   },
+   "properties": {
+    "id": "POI-10",
+    "name": "POI-10",
+    "feature_type": "Point of Interest",
+    "latitude": "11.225211",
+    "longitude": "124.971156",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Moderate"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.975866,
+     11.241227
+    ]
+   },
+   "properties": {
+    "id": "POI-11",
+    "name": "POI-11",
+    "feature_type": "Point of Interest",
+    "latitude": "11.241227",
+    "longitude": "124.975866",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "High"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.94485,
+     11.254234
+    ]
+   },
+   "properties": {
+    "id": "POI-12",
+    "name": "POI-12",
+    "feature_type": "Point of Interest",
+    "latitude": "11.254234",
+    "longitude": "124.94485",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Moderate",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.956799,
+     11.292754
+    ]
+   },
+   "properties": {
+    "id": "POI-13",
+    "name": "POI-13",
+    "feature_type": "Point of Interest",
+    "latitude": "11.292754",
+    "longitude": "124.956799",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.020456,
+     11.203719
+    ]
+   },
+   "properties": {
+    "id": "POI-14",
+    "name": "POI-14",
+    "feature_type": "Point of Interest",
+    "latitude": "11.203719",
+    "longitude": "125.020456",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "Safe / None"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.926275,
+     11.266318
+    ]
+   },
+   "properties": {
+    "id": "POI-15",
+    "name": "POI-15",
+    "feature_type": "Point of Interest",
+    "latitude": "11.266318",
+    "longitude": "124.926275",
+    "capacity_or_notes": "Not available",
+    "flood_hazard": "Safe / None",
+    "landslide_hazard": "High"
+   }
+  }
+ ]
+}

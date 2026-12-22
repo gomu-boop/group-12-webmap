@@ -1,0 +1,25 @@
+id,name,feature_type,latitude,longitude,capacity_or_notes
+POI-01,POI-01,Point of Interest,11.248836,124.980776,Not available
+POI-02,POI-02,Point of Interest,11.24889,124.974235,Not available
+POI-03,POI-03,Point of Interest,11.316901,124.913852,Not available
+POI-04,POI-04,Point of Interest,11.226769,125.025687,Not available
+POI-05,POI-05,Point of Interest,11.21127,125.007462,Not available
+POI-06,POI-06,Point of Interest,11.212131,124.99997,Not available
+POI-07,POI-07,Point of Interest,11.2005,125.001085,Not available
+POI-08,POI-08,Point of Interest,11.19492,125.019999,Not available
+POI-09,POI-09,Point of Interest,11.212892,125.014708,Not available
+POI-10,POI-10,Point of Interest,11.225211,124.971156,Not available
+POI-11,POI-11,Point of Interest,11.241227,124.975866,Not available
+POI-12,POI-12,Point of Interest,11.254234,124.94485,Not available
+POI-13,POI-13,Point of Interest,11.292754,124.956799,Not available
+POI-14,POI-14,Point of Interest,11.203719,125.020456,Not available
+POI-15,POI-15,Point of Interest,11.266318,124.926275,Not available
+EVAC-01,EVAC-01,Evacuation Center,11.234936,124.983688,Not available
+EVAC-02,EVAC-02,Evacuation Center,11.240334,124.997611,Not available
+EVAC-03,EVAC-03,Evacuation Center,11.239116,124.999354,Not available
+EVAC-04,EVAC-04,Evacuation Center,11.230434,124.997085,Not available
+EVAC-05,EVAC-05,Evacuation Center,11.253804,124.921583,Not available
+EVAC-06,EVAC-06,Evacuation Center,11.341145,124.936584,Not available
+EVAC-07,EVAC-07,Evacuation Center,11.21772,125.021683,Not available
+EVAC-08,EVAC-08,Evacuation Center,11.212299,124.9994,Not available
+EVAC-09,EVAC-09,Evacuation Center,11.221708,125.004986,Not available
